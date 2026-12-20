@@ -131,3 +131,20 @@ Este projeto possui finalidade exclusivamente educacional. Todos os testes foram
 Graduando em Segurança da Informação.
 
 Projeto desenvolvido em dezembro de 2026 — DIO.
+
+## 📸 Evidências do laboratório
+
+### 1. Teste de autenticação FTP
+![Teste FTP](01-teste-ftp.png)
+
+### 2. Acesso ao DVWA
+![Acesso DVWA](02-acesso-dvw.png)
+
+### 3. Teste de autenticação HTTP
+![Teste HTTP](03-teste-http.png)
+
+### 4. Teste de autenticação SMB
+![Teste SMB](04-teste-smb.png)
+
+### 5. Validação com SMBClient
+![Validação SMB](05-validacao-smb.png)
